@@ -145,7 +145,7 @@ export function Checkout() {
                 </ExibicaoItemPedidoContainer>
             </PanelAutoHeightContainer>
 
-            <PanelContainer width={47} height={15} marginTop={0.5}>
+            <PanelContainer width={46} height={15} marginTop={0.5}>
                 <SubTitleContainer>
                     <CurrencyDollar  size={32} color={defaultTheme['purple-500']} />
                     <MapPinLineLabelContainer>Pagamento</MapPinLineLabelContainer>
